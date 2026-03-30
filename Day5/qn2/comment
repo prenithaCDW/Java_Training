@@ -1,0 +1,5 @@
+javac -cp .:/lib/postgresql-42.7.10.jar Transaction.java
+java -cp .:lib/postgresql-42.7.10.jar Transaction jdbc:postgresql://localhost:5432/java_training prenithasp Iamaboss$$12345
+java -cp .:lib/postgresql-42.7.10.jar Completeable jdbc:postgresql://localhost:5432/student prenithasp Iamaboss$$12345
+\quit => to quit
+psql -U username -d dbname
