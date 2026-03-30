@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../../Downloads"
+		}
+	],
+	"settings": {
+		"java.project.sourcePaths": [
+			"Day3/qn1",
+			"Day2",
+			"Day1",
+			"Day 4"
+		]
+	}
+}
